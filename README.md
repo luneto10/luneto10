@@ -1,8 +1,24 @@
-Hi, I’m Luciano Carvalho
+# Hi, I'm Luciano Carvalho
 
-- I'm a student at the University of Nebraska-Lincoln in the Honors Program
-- My major is Computer Science with minors in Math and Business
-- I’m interested in data science and software development.
-- I’m looking for an internship and cooperate with open source projects.
-- How to reach me: lucianocarvalhodev@gmail.com
-- Linkedin: https://www.linkedin.com/in/luciano-carvalho-honors-computerscience-developer/
+Computer Science student at the University of Nebraska–Lincoln (Honors Program, minors in Math and Business, class of 2027).
+Joining **Microsoft** after graduation in 2027.
+
+I like building developer tools and AI-powered apps, from the database up to the UI.
+
+## Featured projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [**Synaptik**](https://github.com/luneto10/Synaptik) | Design databases visually; the canvas becomes SQL, Prisma schemas and EF Core models in real time | TypeScript, Go, Docker |
+| [**Ekko Copilot**](https://github.com/luneto10/ekko-copilot) | Live answers during customer calls, grounded in Microsoft 365 | TypeScript, Azure AI Speech |
+| [**Machiavillager**](https://github.com/luneto10/machiavillager) | A chaotic, scheming AI companion NPC for Minecraft | Java (Fabric), Python, FastAPI, PydanticAI |
+| [**Forms Responder**](https://github.com/luneto10/forms-responder-plugin) | Agent skills package for careful browser form completion | Python, Codex / Claude Code |
+| [**Voting System**](https://github.com/luneto10/voting-system) | Create forms, collect answers and manage submissions | Go, PostgreSQL, Docker |
+
+## Tech I use
+
+TypeScript · React · Next.js · Python · FastAPI · Go · C# / .NET · Java · PostgreSQL · Docker · Azure
+
+## Find me
+
+[LinkedIn](https://www.linkedin.com/in/luciano-carvalho-honors-computerscience-developer/)
