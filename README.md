@@ -1,6 +1,6 @@
 # Hi, I'm Luciano Carvalho
 
-Computer Science student at the University of Nebraska–Lincoln (Honors Program, minors in Math and Business, class of 2027).
+Computer Science student at the University of Nebraska–Lincoln (Honors Program, minors in Math and Entrepreneurship, class of 2027).
 Joining **Microsoft** after graduation in 2027.
 
 I like building developer tools and AI-powered apps, from the database up to the UI.
