@@ -5,7 +5,7 @@ Joining **Microsoft** after graduation in 2027.
 
 I like building developer tools and AI-powered apps, from the database up to the UI.
 
-**[See my portfolio: portfolio.luneto.dev](https://portfolio.luneto.dev)**, a night train past the websites I designed and built.
+**[See my portfolio: luneto.dev](https://luneto.dev)**, a night train past the websites I designed and built.
 
 ## Featured projects
 
@@ -23,4 +23,4 @@ TypeScript · React · Next.js · Python · FastAPI · Go · C# / .NET · Java �
 
 ## Find me
 
-[Portfolio](https://portfolio.luneto.dev) · [LinkedIn](https://www.linkedin.com/in/luciano-carvalho-honors-computerscience-developer/)
+[Portfolio](https://luneto.dev) · [LinkedIn](https://www.linkedin.com/in/luciano-carvalho-honors-computerscience-developer/)
