@@ -1,6 +1,6 @@
 # Luciano Neto
 
-**Software engineer. I build from the database up to the pixel.**
+**Software Engineer · Full Stack Engineer**
 
 Software Engineering Intern at Microsoft (2026), Incoming Software Engineer, Summer 2027.<br>
 Computer Science at the University of Nebraska–Lincoln, Honors Program, minors in Mathematics and Entrepreneurship.
@@ -49,6 +49,5 @@ Concept sites for invented businesses. Each one moves in its own way: open one a
 
 ## What I work with
 
-**Back end:** Go, Python, FastAPI, C# / .NET, Java, PostgreSQL<br>
-**Front end:** TypeScript, React, Next.js, Astro, Tailwind<br>
-**Cloud and AI:** Docker, Azure, agent tooling
+**Back end and front end:** Go, Python, FastAPI, C# / .NET, Java, PostgreSQL, TypeScript, React, Next.js, Astro, Tailwind<br>
+**Cloud and AI:** Azure, AWS, GCP, Docker, agent tooling
